@@ -102,3 +102,21 @@ You can run the notebook either in **Google Colab** or locally.
    ```bash
    git clone https://github.com/emal03/ventilator-ml-project.git
    cd ventilator-ml-project
+
+Create a virtual environment and install dependencies (example):
+
+!pip install -r requirements.txt
+
+
+If you don’t have requirements.txt yet, install the basics:
+pandas, numpy, scikit-learn, matplotlib, seaborn, openpyxl.
+
+Launch Jupyter and open code.ipynb.
+
+🔍 Limitations
+
+Extremely small sample size → results are not generalizable
+
+No external validation or cross-site data
+
+Intended for learning, prototyping and portfolio showcasing, not for use in real-world clinical settings
