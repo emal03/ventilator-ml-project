@@ -105,15 +105,17 @@ You can run the notebook either in **Google Colab** or locally.
 
 Create a virtual environment and install dependencies (example):
 
+```bash
 !pip install -r requirements.txt
 
 
 If you don’t have requirements.txt yet, install the basics:
+```bash
 pandas, numpy, scikit-learn, matplotlib, seaborn, openpyxl.
 
 Launch Jupyter and open code.ipynb.
 
-🔍 Limitations
+### Option :🔍 Limitations
 
 Extremely small sample size → results are not generalizable
 
